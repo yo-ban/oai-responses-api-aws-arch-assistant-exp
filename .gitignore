@@ -1,0 +1,8 @@
+dist/
+node_modules/
+.env
+server/.env
+AGENTS.md
+server/scripts
+.pnpm-store
+_*docs/
